@@ -44,7 +44,7 @@ from .runtime import (
 from .status import Status
 from .stream import DecryptStream, EncryptStream
 
-__version__ = "0.9.4"
+__version__ = "0.9.5"
 
 __all__ = [
     "DecryptStream",
